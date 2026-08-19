@@ -39,9 +39,9 @@ const industries = [
 ]
 
 const contactInfo = [
-  { icon: Mail, text: 'hello@ruvees.com' },
-  { icon: Phone, text: '+91 12345 67890' },
-  { icon: MapPin, text: 'India' },
+  { icon: Mail, text: 'info@ruvees.in' },
+  { icon: Phone, text: '+91 9160792057' },
+  { icon: MapPin, text: 'Hyderabad, Telangana, 500097, INDIA' },
   { icon: Clock, text: '24/7 Online Support' },
 ]
 
@@ -168,7 +168,7 @@ export function Footer() {
           transition={{ duration: 0.5, delay: 0.3 }}
         >
           <p className="text-xs text-rv-text-light/60">
-            &copy; 2024 RuVees IT Solutions. All Rights Reserved.
+            &copy; 2026 RuVees IT Solutions. All Rights Reserved.
           </p>
           <div className="flex items-center gap-4 text-xs text-rv-text-light/60">
             <a href="#" className="hover:text-white transition-colors">
